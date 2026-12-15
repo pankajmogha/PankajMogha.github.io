@@ -123,10 +123,10 @@
   "publications": [
     {
       "name": "Shape, Shrink, Spheroid: A DIY High-throughput Spheroid Generation Device",
-      "publisher": "bioRxiv",
-      "releaseDate": "2026-06-03",
-      "url": "https://doi.org/10.64898/2026.05.31.729042",
-      "summary": "Mogha, P., Mukherjee, S., Gangwar, T., Roy, D., Vichare, A., Kulkarni, S., Sharma, V., & Majumder, A."
+      "publisher": "Biofabrication",
+      "releaseDate": "2026-07-31",
+      "url": "https://doi.org/10.1088/1758-5090/ae8bdd",
+      "summary": "Mogha, P., Mukherjee, S., Gangwar, T., Roy, D., Vichare, A., Kulkarni, S., Sharma, V., & Majumder, A. 18(3):035039."
     },
     {
       "name": "Modeling functional responses to pollutant exposure using modular hydrogel supported vascularized alveolosphere-on-a-chip",
