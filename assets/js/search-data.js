@@ -72,7 +72,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-recent-interesting-papers-on-mechanobiology",
+            },{id: "post-my-contribution-to-science",
+        
+          title: "My contribution to science",
+        
+        description: "A thematic map of my publications and what each one contributed to mechanobiology, stem cell engineering, and organ-on-chip models.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/my-contribution-to-science/";
+          
+        },
+      },{id: "post-recent-interesting-papers-on-mechanobiology",
         
           title: "Recent interesting papers on Mechanobiology",
         
