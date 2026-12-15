@@ -88,11 +88,12 @@
   type: time_table
   contents:
     - title: "Shape, Shrink, Spheroid: A DIY High-throughput Spheroid Generation Device"
-      institution: bioRxiv
+      institution: Biofabrication
       year: 2026
       description:
         - Mogha, P., Mukherjee, S., Gangwar, T., Roy, D., Vichare, A., Kulkarni, S., Sharma, V., & Majumder, A.
-        - "doi:10.64898/2026.05.31.729042"
+        - "18(3):035039"
+        - "doi:10.1088/1758-5090/ae8bdd"
     - title: Modeling functional responses to pollutant exposure using modular hydrogel supported vascularized alveolosphere-on-a-chip
       institution: Biomaterials Science
       year: 2025
