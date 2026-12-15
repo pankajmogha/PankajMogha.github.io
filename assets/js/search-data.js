@@ -72,7 +72,29 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-mechanobiology",
+            },{id: "post-recent-interesting-papers-on-mechanobiology",
+        
+          title: "Recent interesting papers on Mechanobiology",
+        
+        description: "Recent mechanobiology papers from 2024-2025 that are shifting how we think about nuclear mechanics, genomic regulation, and therapeutic translation.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/recent-interesting-papers-on-mechanobiology/";
+          
+        },
+      },{id: "post-seminal-papers-on-mechanobiology",
+        
+          title: "Seminal papers on Mechanobiology",
+        
+        description: "The foundational papers that built the field of mechanobiology, from geometric control of cell fate to YAP mechanotransduction.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/seminal-papers-on-mechanobiology/";
+          
+        },
+      },{id: "post-mechanobiology",
         
           title: "Mechanobiology",
         
