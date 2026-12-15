@@ -46,7 +46,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "Materials for courses you taught. Replace this text with your description.",
+          description: "Teaching experience and teaching assistantships.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
