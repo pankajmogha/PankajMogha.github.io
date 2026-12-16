@@ -72,7 +72,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-my-contribution-to-science",
+            },{id: "post-recent-interesting-papers-on-rna-structure",
+        
+          title: "Recent interesting papers on RNA structure",
+        
+        description: "Recent RNA structure papers from 2024-2025 on cryo-EM of protein-free RNAs, single-molecule ensembles, and the human ribosome at 1.9 angstroms.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/recent-interesting-papers-on-rna-structure/";
+          
+        },
+      },{id: "post-my-contribution-to-science",
         
           title: "My contribution to science",
         
@@ -81,6 +92,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/my-contribution-to-science/";
+          
+        },
+      },{id: "post-seminal-papers-on-rna-structure",
+        
+          title: "Seminal papers on RNA structure",
+        
+        description: "The foundational papers of RNA structural biology, from the first nucleic acid sequence to single-molecule structure determination.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/seminal-papers-on-rna-structure/";
           
         },
       },{id: "post-recent-interesting-papers-on-mechanobiology",
@@ -103,6 +125,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/seminal-papers-on-mechanobiology/";
+          
+        },
+      },{id: "post-rna-structure",
+        
+          title: "RNA structure",
+        
+        description: "An introduction to RNA structure as a regulatory layer, from secondary structure and modifications to single-molecule ensembles.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/rna-structure/";
           
         },
       },{id: "post-mechanobiology",
