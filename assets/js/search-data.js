@@ -83,6 +83,17 @@ ninja.data = [{
             window.location.href = "/blog/2026/recent-interesting-papers-on-rna-structure/";
           
         },
+      },{id: "post-recent-interesting-papers-on-organ-on-chip",
+        
+          title: "Recent interesting papers on Organ-on-chip",
+        
+        description: "Recent organ-on-chip papers from 2024-2025 on immune-competent lung chips, eighteen-organ body-on-chip systems, and organoid integration.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/recent-interesting-papers-on-organ-on-chip/";
+          
+        },
       },{id: "post-my-contribution-to-science",
         
           title: "My contribution to science",
@@ -103,6 +114,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/seminal-papers-on-rna-structure/";
+          
+        },
+      },{id: "post-seminal-papers-on-organ-on-chip",
+        
+          title: "Seminal papers on Organ-on-chip",
+        
+        description: "The foundational papers of the organ-on-chip field, from the first microscale cell culture analog to the breathing lung chip and multi-organ systems.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/seminal-papers-on-organ-on-chip/";
           
         },
       },{id: "post-recent-interesting-papers-on-mechanobiology",
@@ -136,6 +158,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/rna-structure/";
+          
+        },
+      },{id: "post-organ-on-chip",
+        
+          title: "Organ-on-chip",
+        
+        description: "An introduction to organ-on-chip models, from the first breathing lung chip to multi-organ body-on-chip systems.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/organ-on-chip/";
           
         },
       },{id: "post-mechanobiology",
