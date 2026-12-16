@@ -72,7 +72,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-recent-interesting-papers-on-rna-structure",
+            },{id: "post-recent-interesting-papers-on-single-cell-and-spatial-transcriptomics",
+        
+          title: "Recent interesting papers on single-cell and spatial transcriptomics",
+        
+        description: "Recent single-cell and spatial transcriptomics papers from 2024-2025 on 3D tissue blocks, cortical atlases, and spatiotemporal reconstruction.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/recent-interesting-papers-on-spatial-transcriptomics/";
+          
+        },
+      },{id: "post-recent-interesting-papers-on-rna-structure",
         
           title: "Recent interesting papers on RNA structure",
         
@@ -103,6 +114,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/my-contribution-to-science/";
+          
+        },
+      },{id: "post-seminal-papers-on-single-cell-and-spatial-transcriptomics",
+        
+          title: "Seminal papers on single-cell and spatial transcriptomics",
+        
+        description: "The foundational papers of single-cell and spatial transcriptomics, from the first single-cell transcriptome to tissue-scale atlases.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/seminal-papers-on-spatial-transcriptomics/";
           
         },
       },{id: "post-seminal-papers-on-rna-structure",
@@ -136,6 +158,17 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2026/recent-interesting-papers-on-mechanobiology/";
+          
+        },
+      },{id: "post-single-cell-and-spatial-transcriptomics",
+        
+          title: "Single-cell and spatial transcriptomics",
+        
+        description: "An introduction to single-cell and spatial transcriptomics, from the first single-cell experiment to transcriptome-scale tissue atlases.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/spatial-transcriptomics/";
           
         },
       },{id: "post-seminal-papers-on-mechanobiology",
