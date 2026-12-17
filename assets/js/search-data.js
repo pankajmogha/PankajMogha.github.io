@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-repositories",
           title: "Repositories",
-          description: "Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.",
+          description: "Open-source repositories and contributions.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
@@ -53,7 +53,7 @@ ninja.data = [{
           },
         },{id: "nav-people",
           title: "People",
-          description: "profile",
+          description: "Profile and collaborators.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/people/";
@@ -264,6 +264,13 @@ ninja.data = [{
           window.open("mailto:%62%69%6F%74%65%63%68.%70%61%6E%6B%61%6A@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/pankajmogha", "_blank");
+        },
+      },{
         id: 'social-orcid',
         title: 'ORCID',
         section: 'Socials',
@@ -275,7 +282,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=3grCAfEAAAAJ&hl=en", "_blank");
+          window.open("https://scholar.google.com/citations?user=3grCAfEAAAAJ", "_blank");
         },
       },{
         id: 'social-x',
