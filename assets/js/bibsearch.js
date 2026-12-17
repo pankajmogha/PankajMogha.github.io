@@ -52,8 +52,18 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const updateInputField = () => {
     const hashValue = decodeURIComponent(window.location.hash.substring(1)); // Remove the '#' character
-    document.getElementById("bibsearch").value = hashValue;
-    filterItems(hashValue);
+    const input = document.getElementById("bibsearch");
+    // A hash that matches an element id (e.g. a citation-key anchor such as #Mogha2026Spheroid)
+    // is an anchor link, not a search term: keep the full list visible and scroll to it.
+    if (hashValue && document.getElementById(hashValue)) {
+      input.value = "";
+      filterItems("");
+      const target = document.getElementById(hashValue);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    input.value = hashValue;
+    filterItems(hashValue.toLowerCase());
   };
 
   // Sensitive search. Only start searching if there's been no input for 300 ms
